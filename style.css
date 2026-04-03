@@ -1,0 +1,56 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #ff4500;
+    color: white;
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+#contenedor-ofertas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tarjeta-chollo {
+    background: white;
+    border-radius: 15px;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.tarjeta-chollo:hover {
+    transform: scale(1.05);
+}
+
+.precio-antes {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.precio-ahora {
+    font-size: 1.5rem;
+    color: #ff4500;
+    font-weight: bold;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
